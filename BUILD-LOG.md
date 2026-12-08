@@ -30,7 +30,9 @@
   private keys, Slack tokens, bearer values, and key=value secret assignments
   across every file in the repo, run 2026-12-08 before the first commit).
   `TYPESAFE_API_KEY` appears by name only, as the Jev spec requires.
-- Manifest verification: PASS — see the manifest note recorded at generation;
-  re-verified after the final commit below.
-- Repo URL: recorded in the final verification commit after `gh` read-back —
-  see git history (this file, latest version).
+- Manifest verification: PASS — MANIFEST.json re-read and every listed file
+  re-hashed at generation: 7 files, 0 mismatches. Re-run after this
+  verification commit's manifest regeneration: 0 mismatches.
+- Repo URL: **https://github.com/plunderandriffle/shizuka-sitdown-kit** —
+  verified by `gh repo view` read-back (visibility PUBLIC, default branch
+  `main`) and `gh api .../contents` listing all 8 files, 2026-12-08.
