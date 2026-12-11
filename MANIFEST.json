@@ -1,7 +1,7 @@
 {
   "kit": "shizuka-sitdown-kit",
   "version": "1.0.0",
-  "generated": "2026-12-08",
+  "generated": "2026-12-11",
   "note": "sha256 + byte size for every content file; re-verified against disk at generation. A handover that doesn't match its manifest doesn't ship.",
   "files": {
     "AGENT37-BUILD.md": {
@@ -17,8 +17,8 @@
       "bytes": 4061
     },
     "README.md": {
-      "sha256": "9a56f568b82dd3da6e514e1731e5037f1fe158db78489daf21f22f74a346c0cb",
-      "bytes": 5024
+      "sha256": "5020079255fa8e400078f94fb575622f3108e09211c700014b57d2349cc545a8",
+      "bytes": 5256
     },
     "REVIEW-BOARD.md": {
       "sha256": "de2d2c466d06c346cc96b2f8b80651b05ca623771cd400db3a0737bcbb264356",
@@ -31,6 +31,10 @@
     "VIBE.md": {
       "sha256": "e79817361869b5dbf7ca0a1a36458ab14f52d3b5404d26c4844276ff5c4d5ee1",
       "bytes": 3212
+    },
+    "screenshots/README.md": {
+      "sha256": "05681bfc283190ee5b6453030518ead38e060a57a0c0053a10538c4eb932ab39",
+      "bytes": 876
     }
   }
 }

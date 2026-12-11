@@ -1,5 +1,7 @@
 # Shizuka Sitdown
 
+> **Receiving Muse — view `screenshots/README.md` FIRST.** It explains why this kit has no Space screenshots (there is no Space UI to capture) and what to build from instead. Do not invent a UI from a different Space's captures.
+
 **Name of record:** Shizuka Sitdown (Dave's pick, 2026-12-08). *Shizuka* (静か) means
 quiet / calm. Working name "Japanese Sitdown with Muse" is superseded.
 
