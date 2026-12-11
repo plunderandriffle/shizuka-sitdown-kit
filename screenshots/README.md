@@ -1,16 +1,19 @@
-# Screenshots — N/A: no Shizuka Sitdown Space exists yet to capture
+# Screenshots — BLOCKED: capture owed, none shipped yet
 
-Shizuka Sitdown is currently a spec kit (product spec, vibe rules,
-Review Board flow, explainer briefs, Agent37 build adapter). No live
-Shizuka Sitdown Space has been built — automatic bookmark pulling is
-Unverified and no JA episode has been produced (see README.md,
-"Honest state"). There is therefore no real surface to photograph,
-and captures of the separate Sitdown with Muse Space would
-misrepresent this product, so there are deliberately no PNGs here.
+A Shizuka Sitdown Space does exist (slug `shizuka-sitdown`, the
+bilingual bookmark Review Board), but no real capture of it is in this
+kit yet: at the 2026-12-11 screenshots pass there was no inspection
+render of the Space available and the capture tool was not reachable
+from that worker, so no PNG could be taken honestly. Captures of the
+separate Sitdown with Muse Space would misrepresent this product, and
+mockups are never substituted — so this folder deliberately holds no
+images until a live capture lands.
 
-Build from: `README.md`, `SPEC.md`, `VIBE.md`, and `REVIEW-BOARD.md`
-(the board flow, both rubrics, and the hype ban are the visual spec
-in text form). Once a Shizuka Sitdown Space is built and live,
-capture it live (desktop home / Review Board + mobile home, no
-private data, no member bookmarks) and replace this note with
-captioned PNGs.
+Owed: desktop home / Review Board + mobile home, captured live from
+the `shizuka-sitdown` Space, with no private data (no member
+bookmarks, no account data, no keys), captioned here, manifest
+regenerated. Until then, build from `README.md`, `SPEC.md`, `VIBE.md`,
+and `REVIEW-BOARD.md` — the board flow, both rubrics, and the hype ban
+are the visual spec in text form. Note the honest state in README.md:
+automatic bookmark pulling is Unverified and no JA episode has been
+produced.
